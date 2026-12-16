@@ -8,42 +8,42 @@
     "strom_eur_mwh": 168.694,
     "brent_eur_bbl": null,
     "ttf_eur_mwh": null,
-    "ttf_ct_kwh": 7.071,
+    "ttf_ct_kwh": 7.104,
     "heizoel_eur_liter": null,
     "kw_label": "2026-KW51"
   },
   "fuel_prices": {
-    "e5": 1.858,
-    "e10": 1.799,
-    "diesel": 2.008
+    "e5": 1.886,
+    "e10": 1.827,
+    "diesel": 2.04
   },
   "vehicle_comparison": {
     "ice": {
       "label": "Benziner",
-      "price_label": "1.86 €/L",
-      "km_for_budget": 414,
-      "cost_per_100km": 12.08
+      "price_label": "1.89 €/L",
+      "km_for_budget": 408,
+      "cost_per_100km": 12.26
     },
     "bev_home": {
       "label": "Heimladen",
       "price_label": "36 ct/kWh",
       "km_for_budget": 767,
       "cost_per_100km": 6.52,
-      "savings_pct": 46.0
+      "savings_pct": 46.8
     },
     "bev_public_ac": {
       "label": "Öffentlich AC",
       "price_label": "54 ct/kWh",
       "km_for_budget": 514,
       "cost_per_100km": 9.72,
-      "savings_pct": 19.5
+      "savings_pct": 20.7
     },
     "bev_public_dc": {
       "label": "Schnellladen DC",
       "price_label": "64 ct/kWh",
       "km_for_budget": 434,
       "cost_per_100km": 11.52,
-      "savings_pct": 4.6
+      "savings_pct": 6.0
     }
   },
   "heating_costs": {
@@ -52,7 +52,7 @@
       "systems": {
         "gas_boiler": {
           "label": "Gasheizung",
-          "weekly_cost_eur": 99.47
+          "weekly_cost_eur": 46.82
         },
         "oil_boiler": {
           "label": "Ölheizung",
@@ -69,7 +69,7 @@
       "systems": {
         "gas_boiler": {
           "label": "Gasheizung",
-          "weekly_cost_eur": 53.05
+          "weekly_cost_eur": 24.97
         },
         "oil_boiler": {
           "label": "Ölheizung",
@@ -84,7 +84,7 @@
   },
   "reference": {
     "bdew_electricity_ct_kwh": 36.2,
-    "bdew_gas_ct_kwh": 30.0,
+    "bdew_gas_ct_kwh": 14.12,
     "bdew_reference_period": "2026-12 (auto)",
     "public_charging_ac_ct_kwh": 54.0,
     "public_charging_dc_ct_kwh": 64.0
