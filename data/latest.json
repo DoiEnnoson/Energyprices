@@ -1,49 +1,49 @@
 {
   "meta": {
-    "generated": "2026-12-18",
+    "generated": "2026-12-19",
     "current_week": "2026-KW51",
     "base_date": "2026-01-01"
   },
   "current_week": {
-    "strom_eur_mwh": 167.677,
-    "brent_eur_bbl": 79.974,
-    "ttf_eur_mwh": 69.963,
-    "ttf_ct_kwh": 6.972,
-    "heizoel_eur_liter": 0.792,
+    "strom_eur_mwh": 164.244,
+    "brent_eur_bbl": 80.713,
+    "ttf_eur_mwh": 70.215,
+    "ttf_ct_kwh": 7.011,
+    "heizoel_eur_liter": 0.798,
     "kw_label": "2026-KW51"
   },
   "fuel_prices": {
-    "e5": 1.813,
-    "e10": 1.753,
-    "diesel": 1.997
+    "e5": 1.822,
+    "e10": 1.762,
+    "diesel": 2.021
   },
   "vehicle_comparison": {
     "ice": {
       "label": "Benziner",
-      "price_label": "1.81 €/L",
-      "km_for_budget": 424,
-      "cost_per_100km": 11.78
+      "price_label": "1.82 €/L",
+      "km_for_budget": 422,
+      "cost_per_100km": 11.84
     },
     "bev_home": {
       "label": "Heimladen",
       "price_label": "36 ct/kWh",
       "km_for_budget": 767,
       "cost_per_100km": 6.52,
-      "savings_pct": 44.7
+      "savings_pct": 44.9
     },
     "bev_public_ac": {
       "label": "Öffentlich AC",
       "price_label": "54 ct/kWh",
       "km_for_budget": 514,
       "cost_per_100km": 9.72,
-      "savings_pct": 17.5
+      "savings_pct": 17.9
     },
     "bev_public_dc": {
       "label": "Schnellladen DC",
       "price_label": "64 ct/kWh",
       "km_for_budget": 434,
       "cost_per_100km": 11.52,
-      "savings_pct": 2.2
+      "savings_pct": 2.7
     }
   },
   "heating_costs": {
