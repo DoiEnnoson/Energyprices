@@ -1,49 +1,49 @@
 {
   "meta": {
-    "generated": "2026-12-22",
+    "generated": "2026-12-23",
     "current_week": "2026-KW52",
     "base_date": "2026-01-01"
   },
   "current_week": {
-    "strom_eur_mwh": 172.102,
+    "strom_eur_mwh": 170.614,
     "brent_eur_bbl": null,
     "ttf_eur_mwh": null,
-    "ttf_ct_kwh": 6.842,
+    "ttf_ct_kwh": 6.926,
     "heizoel_eur_liter": null,
     "kw_label": "2026-KW52"
   },
   "fuel_prices": {
-    "e5": 2.036,
-    "e10": 1.976,
-    "diesel": 2.181
+    "e5": 2.031,
+    "e10": 1.972,
+    "diesel": 2.185
   },
   "vehicle_comparison": {
     "ice": {
       "label": "Benziner",
-      "price_label": "2.04 €/L",
-      "km_for_budget": 378,
-      "cost_per_100km": 13.23
+      "price_label": "2.03 €/L",
+      "km_for_budget": 379,
+      "cost_per_100km": 13.2
     },
     "bev_home": {
       "label": "Heimladen",
       "price_label": "36 ct/kWh",
       "km_for_budget": 767,
       "cost_per_100km": 6.52,
-      "savings_pct": 50.7
+      "savings_pct": 50.6
     },
     "bev_public_ac": {
       "label": "Öffentlich AC",
       "price_label": "54 ct/kWh",
       "km_for_budget": 514,
       "cost_per_100km": 9.72,
-      "savings_pct": 26.5
+      "savings_pct": 26.4
     },
     "bev_public_dc": {
       "label": "Schnellladen DC",
       "price_label": "64 ct/kWh",
       "km_for_budget": 434,
       "cost_per_100km": 11.52,
-      "savings_pct": 12.9
+      "savings_pct": 12.7
     }
   },
   "heating_costs": {
@@ -52,7 +52,7 @@
       "systems": {
         "gas_boiler": {
           "label": "Gasheizung",
-          "weekly_cost_eur": 46.82
+          "weekly_cost_eur": 70.03
         },
         "oil_boiler": {
           "label": "Ölheizung",
@@ -69,7 +69,7 @@
       "systems": {
         "gas_boiler": {
           "label": "Gasheizung",
-          "weekly_cost_eur": 24.97
+          "weekly_cost_eur": 37.35
         },
         "oil_boiler": {
           "label": "Ölheizung",
@@ -84,7 +84,7 @@
   },
   "reference": {
     "bdew_electricity_ct_kwh": 36.2,
-    "bdew_gas_ct_kwh": 14.12,
+    "bdew_gas_ct_kwh": 21.12,
     "bdew_reference_period": "2026-12 (auto)",
     "public_charging_ac_ct_kwh": 54.0,
     "public_charging_dc_ct_kwh": 64.0
